@@ -1,34 +1,44 @@
-# Madison Charlton | Software & Applied AI Portfolio
+# Madison Charlton
 
-**Independent software developer · Applied AI researcher · Technology entrepreneur · Toronto, Canada**
+**Software development · Applied AI · Product delivery · Commercial automation**
 
-I build software that turns unconventional problems into working products: mobile applications, document and publishing automation, and experimental AI systems. My surviving original source code dates to 1995. My current development workflow uses AI-assisted tooling.
+Toronto, Canada | they/she
 
-## Selected work at a glance
+I develop working software across mobile applications, automation and applied AI research. My experience combines commercial ownership, rapid product delivery, technical investigation and a documented programming history dating to 1995. Contemporary development uses AI-assisted tools.
 
-| Project | Evidence | What it demonstrates |
+## Start here — evidence for technical hiring
+
+| Evidence | What to inspect |
+| --- | --- |
+| **Three released Apple apps** | [Engineering case studies and validation](PRODUCT_ENGINEERING.md) · [App Store portfolio](https://apps.apple.com/ca/developer/madison-charlton/id6830936505) |
+| **Python data quality and automation** | [Corpus preparation implementation](corpus_clean.py) · [Five runnable smoke tests](test_corpus_clean.py) |
+| **Swift audio mathematics** | [Note math implementation](NoteMath.swift) · [Eight runnable checks](NoteMathSmokeTests.swift) |
+| **Commercial publishing infrastructure** | Automated workflows supporting 3,000+ distributed titles and approximately CAD $500K in cumulative sales (self-reported business figures). |
+| **Independent AI research** | [Selected deposited research](#selected-independent-ai-research) |
+| **Original pre-AI programming** | [Selected historical source and provenance](CLASSIC_MACINTOSH.md) |
+
+## Shipped products
+
+| Product | Problem and technical scope | Release |
 | --- | --- | --- |
-| Commercial publishing automation | 3,000+ distributed titles, approximately CAD $500K in sales (self-reported business figures) | End-to-end workflow design, automation, commercial ownership |
-| [Corpus preparation component](corpus_clean.py) | [Runnable tests](test_corpus_clean.py) | Python, text processing, data quality, reproducible validation |
-| [Tapane](https://apps.apple.com/ca/app/tapane-propane-tank-level/id6846611772) | Live App Store product | Applied acoustics, mobile sensing, calibrated estimates |
-| [Kertwang](https://apps.apple.com/ca/app/kertwang-instrument-tuner/id6843818326) | Live App Store product | Real-time audio analysis, instrument tuning, consumer UX |
-| [CLOWNSOURCED!](https://apps.apple.com/ca/app/clownsourced/id6843201071) | Live App Store product | Interactive software, release ownership, Game Center, in-app purchases |
-| Independent AI research | Selected DOI-linked publications below | Experimental design, mathematical reasoning, model evaluation |
-| [Classic Macintosh source archive](CLASSIC_MACINTOSH.md) | Original Pascal source, 1995–1996 | Event-driven programming, graphics, native extension interfaces; predates generative AI |
+| **Tapane** | Acoustic sensing, calibration, mobile audio processing and handling uncertain readings | [App Store](https://apps.apple.com/ca/app/tapane-propane-tank-level/id6846611772) |
+| **Kertwang** | Real-time pitch analysis, instrument tuning and audio utilities | [App Store](https://apps.apple.com/ca/app/kertwang-instrument-tuner/id6843818326) |
+| **CLOWNSOURCED!** | Consumer game design, native Swift development, Game Center and in-app purchases | [App Store](https://apps.apple.com/ca/app/clownsourced/id6843201071) |
 
-[Apple developer portfolio](https://apps.apple.com/ca/developer/madison-charlton/id6830936505)
+[Architecture, design decisions and recorded test evidence →](PRODUCT_ENGINEERING.md)
 
-## Technical work sample: corpus preparation
+## Runnable work samples
 
-The selected component from my BookForge project turns extracted page text into prose suitable for further analysis. It repairs Unicode, removes repeated page furniture, classifies non-prose pages, handles line-ending hyphenation, reflows text and filters low-quality paragraphs. It produces processing statistics as well as text. No private manuscripts or customer data are included.
+**Python:** The BookForge corpus-preparation component repairs Unicode, removes repeated page furniture, classifies non-prose pages, handles dehyphenation and reflows extracted text. It returns processing statistics alongside the resulting text. No customer or private corpus data is included.
 
-Run the standalone smoke tests (Python 3.9+; standard library only):
+    python3 -m unittest -v test_corpus_clean
 
-```sh
-python3 -m unittest -v test_corpus_clean
-```
+**Swift:** The Kertwang note-math component implements MIDI note parsing, enharmonic notation, frequency conversion and equal-temperament pitch calculations.
 
-The included portfolio tests use synthetic fixtures. They check five basic behaviors; they do not constitute comprehensive validation of extraction accuracy or production performance. The component is separate from my commercial production system.
+    swiftc NoteMath.swift NoteMathSmokeTests.swift -o /tmp/note-math-test
+    /tmp/note-math-test
+
+Both sample test sets passed locally on December 13, 2026. They use synthetic fixtures and do not establish comprehensive production accuracy.
 
 ## Selected independent AI research
 
@@ -44,8 +54,12 @@ These are deposited independent research works, not claims of peer-reviewed acce
 - [2024 Toronto Centre Community Builder Award](https://www.chrismoise.ca/holiday_banquet_2024).
 - [Church-Wellesley Village neighbourhood street signage](https://torontocentreprojects.ca/projects/church-wellesley-village-neighbourhood-branded-street-signs): credited design work.
 
-I bring technical problem-solving together with entrepreneurial responsibility and public-facing project delivery.
+I combine technical problem-solving with entrepreneurial responsibility and public-facing project delivery.
+
+## Historical evidence
+
+The [classic Macintosh collection](CLASSIC_MACINTOSH.md) features original Pascal source from 1995 onward, including native HyperCard extensions and Macintosh Toolbox programming. It is deliberately secondary to the contemporary technical evidence above.
 
 ## Scope and attribution
 
-This repository is an intentionally curated technical portfolio, not a dump of private or commercial codebases. Modern software is developed with AI assistance. Historical samples retain original technical content and copyright years, with encoding, line endings and current author attribution normalized for publication. No historic Git activity has been manufactured. See [provenance manifest](PROVENANCE.json). Rights are reserved unless otherwise stated. Existing app marketing, privacy and support pages are independent of this repository.
+This is a curated employment portfolio, not a dump of private or commercial codebases. Modern software is developed with AI assistance. Historical samples retain original technical content and copyright dates, with encoding, line endings and current author attribution normalized for publication. See [provenance](PROVENANCE.json). Rights are reserved unless otherwise stated. Existing app marketing, privacy and support pages are independent of this repository.

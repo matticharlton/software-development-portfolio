@@ -1,13 +1,23 @@
-# Classic Macintosh development, 1995–1996
+# Original Macintosh software, 1995–1996
 
-Selected surviving original Pascal files from my personal software archive. They show my pre-generative-AI development experience with HyperCard external commands, Macintosh Toolbox APIs, QuickDraw, window events and native applications.
+These selected surviving Pascal implementations establish a programming history predating generative AI. They are historical evidence, not modern production recommendations. No historical Git activity has been fabricated.
 
-| Source | Description |
-| --- | --- |
-| [3D Button Creator](classic_3d_button.pas) | Offscreen graphics and beveled button creation from PICT clipboard content |
-| [Progress XCMD](classic_progress.pas) / [supporting implementation](classic_progress_maincode.pas) | HyperCard external command for a progress window, properties, event handling and drawing |
-| [ScrollCredits XCMD](classic_scroll_credits.pas) / [utility library](classic_hyperutilities.pas) | Scrolling credits extension and helper routines |
-| [Dialog XCMD](classic_dialog.pas) | Native dialog handling |
-| [TableMaker](classic_tablemaker.pas) | Pascal utility application |
+## Featured source: Progress XCMD (August 1995)
 
-Copyright dates and original file hashes are recorded in the [provenance manifest](PROVENANCE.json). Original source files remain unchanged in the archive. Publication copies normalize text encoding and author attribution. These classic Macintosh sources require historical toolchains and dependencies and have not been rebuilt on modern macOS; they are provided as historical source evidence, not as a modern runnable package.
+[Entry point](classic_progress.pas) · [Supporting implementation](classic_progress_maincode.pas)
+
+A native HyperCard external command with a separate implementation unit handling window events, property dispatch, numeric validation, cursor handling and custom progress rendering. The source uses Macintosh Toolbox calls, event records and window pointers.
+
+## Featured source: ScrollCredits (July 1995)
+
+[Extension](classic_scroll_credits.pas) · [Utility library](classic_hyperutilities.pas)
+
+A parameterized native HyperCard extension with resource checks, dialog manipulation and scrolling behavior. Its utility library illustrates reusable supporting routines.
+
+## Additional archival evidence
+
+- [Dialog XCMD](classic_dialog.pas): native dialog callbacks, resource handling and return values.
+- [3D Button Creator](classic_3d_button.pas): experimental QuickDraw offscreen rendering, PICT clipboard processing and bevel geometry. The original comments explicitly identify it as an early prototype.
+- [TableMaker](classic_tablemaker.pas): a small historical HTML table generation utility, included for archival context rather than as a flagship sample.
+
+The [provenance manifest](PROVENANCE.json) records original file dates and hashes. Publication copies normalize encoding, line endings and author attribution; the original archive remains untouched. These sources require historical toolchains and dependencies and have not been rebuilt on modern macOS.
