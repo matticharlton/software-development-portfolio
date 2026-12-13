@@ -10,12 +10,17 @@ I develop working software across mobile applications, automation and applied AI
 
 | Evidence | What to inspect |
 | --- | --- |
+| **AI reliability and research infrastructure** | [KNIGHTSHIFT technical case study](KNIGHTSHIFT.md) · 137/137 existing revision-suite assertions reproduced locally |
 | **Three released Apple apps** | [Engineering case studies and validation](PRODUCT_ENGINEERING.md) · [App Store portfolio](https://apps.apple.com/ca/developer/madison-charlton/id6830936505) |
 | **Python data quality and automation** | [Corpus preparation implementation](corpus_clean.py) · [Five runnable smoke tests](test_corpus_clean.py) |
 | **Swift audio mathematics** | [Note math implementation](NoteMath.swift) · [Eight runnable checks](NoteMathSmokeTests.swift) |
 | **Commercial publishing infrastructure** | Automated workflows supporting 3,000+ distributed titles and approximately CAD $500K in cumulative sales (self-reported business figures). |
 | **Independent AI research** | [Selected deposited research](#selected-independent-ai-research) |
 | **Original pre-AI programming** | [Selected historical source and provenance](CLASSIC_MACINTOSH.md) |
+
+## Featured system: KNIGHTSHIFT
+
+An AI-assisted research infrastructure project that separates generation from verification: frozen experimental criteria, evidence-bound drafting, bibliographic checks, reproducibility gates and explicit failure states. The recovered revision suite was rerun locally on December 13, 2026: **137/137 assertions passed**. [Architecture, test evidence and limitations →](KNIGHTSHIFT.md)
 
 ## Shipped products
 
@@ -42,9 +47,11 @@ Both sample test sets passed locally on December 13, 2026. They use synthetic fi
 
 ## Selected independent AI research
 
-- [Greedy Prompt Compression: Diagnosis, Prognosis, and a Cure](https://doi.org/10.5281/zenodo.21683391)
-- [We Forget It For You Wholesale](https://doi.org/10.5281/zenodo.21684096)
-- [Bounded Uncertainty Metrics Cannot Price Unbounded Confabulation](https://doi.org/10.5281/zenodo.21685412)
+- [Greedy Prompt Compression: Diagnosis, Prognosis, and a Cure](https://doi.org/10.5281/zenodo.21683391) — empirical and theoretical analysis of greedy compression and a proposed repair.
+- [We Forget It For You Wholesale](https://doi.org/10.5281/zenodo.21684096) — compositional failure of unlearning certificates under model merging.
+- [Bounded Uncertainty Metrics Cannot Price Unbounded Confabulation](https://doi.org/10.5281/zenodo.21685412) — mathematical non-identifiability of regret severity from bounded uncertainty metrics.
+- [No Event Horizon](https://doi.org/10.5281/zenodo.21684524) — empirical null result on decisive-fact influence within the tested Pythia configurations.
+- [Consensus Collapse in Language Model Pretraining](https://doi.org/10.5281/zenodo.20548659) — formal analysis of source-conditioned disagreement; public record includes experimental code and technical notes.
 
 These are deposited independent research works, not claims of peer-reviewed acceptance.
 
