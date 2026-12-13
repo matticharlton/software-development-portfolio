@@ -1,0 +1,51 @@
+[
+  {
+    "file": "classic_3d_button.pas",
+    "original_modified_date": "1996-01-05",
+    "original_sha256": "da5da0ed932767cc73ad3638be0d0dd0fea3154b4981b93adfb0ea8aca731523",
+    "publication_sha256": "55a76ddd52117658c99b4e33bc1f43a0b7d32a1c27b5a5b03f8991de3d40168f",
+    "publication_changes": "MacRoman to UTF-8; line-ending normalization; current author attribution where applicable."
+  },
+  {
+    "file": "classic_progress.pas",
+    "original_modified_date": "1995-08-10",
+    "original_sha256": "92841d4e40b3827fc778f6689c8453953dc525046608ed82eb290aa5bcbf7055",
+    "publication_sha256": "682a6f833cab0607405eeb0466062a03fdd89ef54b5b6abb02398f232cdccd7c",
+    "publication_changes": "MacRoman to UTF-8; line-ending normalization; current author attribution where applicable."
+  },
+  {
+    "file": "classic_progress_maincode.pas",
+    "original_modified_date": "1995-08-10",
+    "original_sha256": "880f313a3dbe54259ea8aab31107b93607982da144e101809e1d59195b17d2d8",
+    "publication_sha256": "2c26586c8f71e83e199f0726d51fc0ff73806c5ef0aabac26de21dab8c5944aa",
+    "publication_changes": "MacRoman to UTF-8; line-ending normalization; current author attribution where applicable."
+  },
+  {
+    "file": "classic_scroll_credits.pas",
+    "original_modified_date": "1995-07-16",
+    "original_sha256": "e18b79d9d30bd92f399ebc79374e7dbc27d5afb4279e59fd2faf5044f8ed456b",
+    "publication_sha256": "c7781a4f2458b0af3b6ccb63c05e403c99f51ee3fa22d81be9d50f21e3e48f4a",
+    "publication_changes": "MacRoman to UTF-8; line-ending normalization; current author attribution where applicable."
+  },
+  {
+    "file": "classic_hyperutilities.pas",
+    "original_modified_date": "1995-07-16",
+    "original_sha256": "ed4c5300750f11dc8a23e407cbd506436a56226165528c58fd7f7271ba2eb95e",
+    "publication_sha256": "194a3e8474dd9494ac997824b522da378a892ae1cf3312e564d52b4a4b41afc7",
+    "publication_changes": "MacRoman to UTF-8; line-ending normalization; current author attribution where applicable."
+  },
+  {
+    "file": "classic_dialog.pas",
+    "original_modified_date": "1995-05-25",
+    "original_sha256": "5402dfc36a7cb8ab8375987639ff24c9bdc5c10cfeb363d77b331fde9fa8b12a",
+    "publication_sha256": "f38d05e8870aacdec76ff4a80d3274e2fde320d257798688996a24f820edb938",
+    "publication_changes": "MacRoman to UTF-8; line-ending normalization; current author attribution where applicable."
+  },
+  {
+    "file": "classic_tablemaker.pas",
+    "original_modified_date": "1996-05-29",
+    "original_sha256": "093e7b86e3bbc829416ef83c5fc31bd8089166fcf861dab2dcab3e9f634858f1",
+    "publication_sha256": "786e8077cb2cdab42a649b8a891443a0adf69695536b1cc0c14bd2ab338afdcb",
+    "publication_changes": "MacRoman to UTF-8; line-ending normalization; current author attribution where applicable."
+  }
+]
