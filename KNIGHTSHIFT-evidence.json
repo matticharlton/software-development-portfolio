@@ -1,0 +1,23 @@
+{
+  "project": "KNIGHTSHIFT",
+  "source_version": "1.12.0",
+  "source_date": "2026-10-12",
+  "evaluation_date": "2026-12-13",
+  "environment": "Apple Silicon; Python 3.12; NumPy; isolated temporary directory; credential files excluded",
+  "suite": "Existing General Revision Protocol regression suite",
+  "runs": [
+    {
+      "assertions_passed": 137,
+      "assertions_total": 137,
+      "exit_code": 0,
+      "captured_log_sha256": "7a042fc0d349cfae7609ba5be8dacf5a9fb1d33031c4cae37fcbe66bc7dbf052"
+    },
+    {
+      "assertions_passed": 137,
+      "assertions_total": 137,
+      "exit_code": 0,
+      "captured_log_sha256": "7a042fc0d349cfae7609ba5be8dacf5a9fb1d33031c4cae37fcbe66bc7dbf052"
+    }
+  ],
+  "scope": "Local regression assertions, not independent external verification, a benchmark of model accuracy, or proof of scientific validity. Raw logs and implementation withheld."
+}

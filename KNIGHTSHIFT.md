@@ -1,57 +1,67 @@
-# KNIGHTSHIFT — verification-constrained AI research infrastructure
+# KNIGHTSHIFT | AI reliability in practice
 
-**AI orchestration · evaluation · reproducibility · artifact provenance**
+**Madison Charlton · System designer and independent developer · AI-assisted implementation**
 
-## Problem
+![KNIGHTSHIFT: 137 of 137 regression assertions passed in each of two isolated runs, with matching captured log hashes.](KNIGHTSHIFT-overview.png)
 
-Generating a convincing document is not evidence that its claims are true. Autonomous research workflows must distinguish missing evidence, falsified hypotheses, incomplete experiments, unreliable citations and valid results. The same distinction matters in enterprise AI systems.
+## Executive brief
 
-This is an independently developed, AI-assisted research infrastructure project. The recovered source version inspected for this case study is 1.12.0, dated October 12, 2026.
+**The problem:** Generative systems can produce persuasive artifacts without sufficient evidence to justify their conclusions. In research, the cost of a polished but invalid result is high. In enterprise applications, the analogous problem is approving an unreliable AI-generated decision or artifact.
 
-## Architecture
+**My response:** I designed and built KNIGHTSHIFT, a verification-constrained research workflow in which generated work is assessed separately from its creation. Evidence requirements, deterministic and model-based checks, explicit failure dispositions, and reproducible artifacts are treated as parts of the system rather than afterthoughts.
 
-    Hypothesis and falsifier
-       -> independent-role triage
-       -> frozen experimental specification
-       -> executable experiments and assessment
-       -> evidence-bound draft
-       -> mechanical and adversarial quality gates
-       -> reproducibility and artifact certification
-          | failed or insufficient evidence
-          +-> reject, defer, or return to experimentation
+**Demonstrated result:** The existing revision regression suite passed 137 of 137 assertions in two isolated local runs on December 13, 2026. Captured log hashes matched. This supports the behavior of the tested controls under their fixtures; it does not establish general scientific validity or production-scale performance.
 
-The engine separates generation from assessment, combines deterministic checks with model-based review, verifies bibliographic records, records stage transitions in SQLite, and routes completion requests across providers. Numerical provenance, experiment specifications, artifact hashes and explicit gate verdicts make results inspectable. These mechanisms reduce classes of failure; they do not establish that every generated conclusion is true.
+[Recorded run summary](KNIGHTSHIFT-evidence.json) · [Back to full portfolio](README.md)
 
-A revision protocol explicitly distinguishes cosmetic repairs from changes requiring new experiments, and can return weak results to experiment design. Missing evidence is not treated as a pass.
+## 01 — System design
 
-## Reproduced test evidence
+![Conceptual architecture: generate, verify, dispose; pass, defer and flag are distinct outcomes.](KNIGHTSHIFT-architecture.png)
 
-On December 13, 2026, the archived revision suite was extracted into a temporary directory without credential files and run on Apple Silicon with a clean environment using Python 3.12 and NumPy. The existing suite completed **137/137 assertions successfully (exit code 0)**.
+KNIGHTSHIFT makes a distinction that is essential in high-consequence AI workflows: generating an artifact and establishing grounds to approve it are different responsibilities. The system incorporates persistent workflow state, verification against evidence, explicit failure handling and reproducibility checks. An unavailable prerequisite can prevent certification rather than being silently treated as success.
 
-Representative positive and negative cases observed in the run:
+The diagram is deliberately conceptual: internal policies, precise decision logic, prompts, implementation topology and proprietary revision methods are not disclosed.
 
-| Condition | Expected and observed disposition |
+## 02 — Demonstrated behavior
+
+![Three observed regression cases: evidence-consistent output passes, changed frozen thresholds are flagged, and unrerun reproductions are deferred.](KNIGHTSHIFT-failure-cases.png)
+
+The existing suite includes deliberately defective and corresponding clean fixtures. Representative cases observed during the local reruns:
+
+| Condition | Observed disposition |
 | --- | --- |
-| Declared values match frozen experimental specification | PASS |
-| A threshold changes after preregistration | Critical flag |
-| No frozen threshold available | DEFERRED |
-| A numerical literal duplicates a bound value | Critical flag |
-| Frozen abstract changes after certification | Critical flag |
-| Venue evidence has no dated fetch | DEFERRED |
-| Reproduction archive yields different values | Critical flag |
+| Declared values agree with the frozen specification | PASS |
+| An experimental threshold is altered | Critical flag |
+| Required frozen threshold is absent | DEFERRED |
+| A certified field changes | Critical flag |
+| Reproduced values disagree | Critical flag |
 | Archive exists but has not been rerun | DEFERRED |
 | Reproduction matches bit-for-bit | PASS |
 
-This is a local regression-suite rerun, not an independent peer review or a benchmark against other research systems. It establishes tested behavior on the suite's fixtures, not universal hallucination detection, scientific validity or publication acceptance.
+The suite was run from the archived 1.12.0 source, dated October 12, 2026, in a temporary isolated environment with Python 3.12 and NumPy. Credential files were excluded. Both runs exited successfully, and the captured logs have identical SHA-256 hashes. The [sanitized evidence record](KNIGHTSHIFT-evidence.json) records the date, environment, counts and hashes; it is a self-reported local record, not third-party certification. The underlying suite and logs remain private.
 
-## Why this matters
+## 03 — Relevance beyond academic research
 
-- [Towards end-to-end automation of AI research](https://www.nature.com/articles/s41586-026-10265-5), Nature (2026), demonstrates the growing relevance and limitations of automated research.
-- [CITECHECK](https://aclanthology.org/2026.groundlm-1.58/), 2026, examines retrieval-grounded citation verification.
-- [Evaluation of possibly fabricated references in 500,000 science, engineering, and computing papers](https://pmc.ncbi.nlm.nih.gov/articles/PMC13732075/), PNAS (2026), documents reference-integrity failures in the scholarly record.
+| Enterprise requirement | Demonstrated design capability |
+| --- | --- |
+| AI evaluation and automated QA | Positive and negative regression fixtures, with explicit tested dispositions |
+| Agentic workflows and failure handling | Multi-stage orchestration and persistent workflow state |
+| AI governance and accountable review | Evidence requirements, provenance and documented decisions |
+| Reliability and verification | Distinction between successful, defective and unevaluated artifacts |
+| Applied research and experiment infrastructure | Reproducible evidence, controlled criteria and experimental assessment |
 
-These are independent context for the problem, not comparative evaluations of KNIGHTSHIFT.
+These capabilities are relevant to AI reliability, LLM evaluation, agentic systems, test automation and applied AI development. They are not a claim of deployment at enterprise scale, formal NIST compliance or any specific employer's endorsement.
 
-## Scope of this public case study
+Independent context:
 
-The engine, proprietary protocols, credentials, private experiment artifacts and manuscripts under review remain private. The verified test result is from the recovered source, not a claim that the complete application has been independently audited. Publicly deposited research examples are linked separately in [the portfolio](README.md).
+- [NIST Generative AI Risk Management Framework Profile](https://doi.org/10.6028/NIST.AI.600-1) — trustworthiness and risk-management considerations across AI development and evaluation.
+- [auticon technology project portfolio](https://auticon.com/our-work/) — AI implementation, data validation, test automation and R&D are documented consulting domains.
+- [GitHub guidance on presenting technical projects to hiring managers](https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume) — documentation and selected evidence make technical work inspectable.
+
+## 04 — My contribution and boundaries
+
+I established the research objectives, quality requirements, evaluation criteria and product direction, and developed the system with AI-assisted tooling. Iterative work on the engine was driven by real observed defects and a requirement to turn failure cases into verifiable controls. I can discuss the system's engineering decisions and demonstrate appropriate selected behavior in a mutually agreed written or asynchronous technical assessment.
+
+The complete engine, implementation of its proprietary methods, prompts, credentials, private experiments, raw test logs and manuscripts under review are intentionally withheld. The public materials show what was built and what has been tested without transferring the underlying intellectual property. The observed tests do not prove universal correctness, hallucination elimination or peer-reviewed scientific acceptance. I do not claim an independent audit of the entire engine.
+
+[Publicly deposited research and additional shipped products](README.md)

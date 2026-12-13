@@ -10,7 +10,7 @@ I develop working software across mobile applications, automation and applied AI
 
 | Evidence | What to inspect |
 | --- | --- |
-| **AI reliability and research infrastructure** | [KNIGHTSHIFT technical case study](KNIGHTSHIFT.md) · 137/137 existing revision-suite assertions reproduced locally |
+| **AI reliability and research infrastructure** | [KNIGHTSHIFT technical case study](KNIGHTSHIFT.md) · 137/137 assertions in each of two isolated runs |
 | **Three released Apple apps** | [Engineering case studies and validation](PRODUCT_ENGINEERING.md) · [App Store portfolio](https://apps.apple.com/ca/developer/madison-charlton/id6830936505) |
 | **Python data quality and automation** | [Corpus preparation implementation](corpus_clean.py) · [Five runnable smoke tests](test_corpus_clean.py) |
 | **Swift audio mathematics** | [Note math implementation](NoteMath.swift) · [Eight runnable checks](NoteMathSmokeTests.swift) |
@@ -20,7 +20,9 @@ I develop working software across mobile applications, automation and applied AI
 
 ## Featured system: KNIGHTSHIFT
 
-An AI-assisted research infrastructure project that separates generation from verification: frozen experimental criteria, evidence-bound drafting, bibliographic checks, reproducibility gates and explicit failure states. The recovered revision suite was rerun locally on December 13, 2026: **137/137 assertions passed**. [Architecture, test evidence and limitations →](KNIGHTSHIFT.md)
+[![KNIGHTSHIFT — verification-constrained AI systems; 137/137 assertions passed in each of two isolated runs.](KNIGHTSHIFT-overview.png)](KNIGHTSHIFT.md)
+
+**A working AI reliability system, not merely a generation pipeline.** Independent project design and AI-assisted development, with explicit evidence checks, controlled failure handling and reproducible test outcomes. The existing regression suite passed **137/137 assertions in each of two isolated runs**, with identical captured log hashes. [Read the technical showcase: architecture, failure demonstrations and evidence →](KNIGHTSHIFT.md)
 
 ## Shipped products
 
